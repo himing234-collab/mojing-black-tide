@@ -1,5 +1,9 @@
 # 十剑降神 · 墨境　｜　黑潮渡口
 
+## [进入黑潮渡口副本](https://himing234-collab.github.io/mojing-black-tide/ferry.html)　｜　[试玩十剑九派](https://himing234-collab.github.io/mojing-black-tide/demo.html)
+
+[游戏首页](https://himing234-collab.github.io/mojing-black-tide/)　·　[在线攻略](https://himing234-collab.github.io/mojing-black-tide/guide.html)　·　电脑浏览器直接玩，无需安装
+
 **[▶ 宣传片《剑过留墨》 · 1080p](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Trailer-1080p.mp4)　　[4K · 60 帧](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Trailer-UHD.mp4)　　[轻量版 · 720p](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Trailer.mp4)　　[下载试玩 0.2L1](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Black-Tide-0.2L1.html)**
 
 [![点击获取 86 秒完整宣传片](cover.gif)](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Trailer-1080p.mp4)
@@ -10,7 +14,10 @@
 
 ## 开始试玩
 
-下载上方 HTML 文件，用桌面版 Chrome 或 Edge 打开。无需安装。武库可选墨守、赤霄、湛卢和鱼肠。
+推荐桌面 Chrome 或 Edge。武库按 **Enter** 入渡，按 **Y** 进入满剑意演武。
+
+- **渡口副本 0.2L1**　从竹径打到陆沉舟，可选墨守、赤霄、湛卢和鱼肠。
+- **十剑九派 0.2M**　开放十把名剑与墨守。按 **M** 换派、**G** 施展门派技能、**V** 化身六臂修罗，满剑意再按 **O** 施展六道沉天。
 
 移动 **WASD**　普攻 **J**　格挡 **K**　闪避 **空格**　突进 **U**　蓄力 **I**　换剑 **X**　附身 **R**　绝技 **O**
 
@@ -20,8 +27,6 @@
 
 从 00:16 看三大流派，00:26.5 看十大名剑，00:43.5 看九大门派，00:58.5 看剑魂附身，01:07 进入首领战。
 
-宣传片采用引擎演出。七把扩展名剑、九大门派和六臂修罗为演示内容，当前试玩版尚未开放。
+宣传片采用引擎演出。十剑、九派和六臂修罗可在 0.2M 试玩，镜头和招式效果与片中演出有差别。
 
 ![九大门派分镜](nine.jpg)
-
-
