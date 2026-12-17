@@ -25,6 +25,10 @@
 
 [下载通关破敌谱](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Guide.html)　·　[全部发行文件](https://github.com/himing234-collab/mojing-black-tide/releases/tag/v0.2L1)
 
+## 游戏配乐
+
+首次点击或按键后响起，点「乐」可单独开关。拨弦与箫声音色由浏览器合成。旋律根据 John Barrow 1804 年 [《Travels in China》第 316 页《Moo-Lee-Wha》](https://www.gutenberg.org/cache/epub/28729/pg28729-images.html#Page_316) 公版谱移调改编。
+
 ## 片中招式
 
 从 00:16 看三大流派，00:26.5 看十大名剑，00:43.5 看九大门派，00:58.5 看剑魂附身，01:07 进入首领战。
