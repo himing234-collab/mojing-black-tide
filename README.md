@@ -1,6 +1,6 @@
 # 十剑降神 · 墨境　｜　黑潮渡口
 
-**[▶ 宣传片《剑过留墨》 · 1080p](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Trailer-1080p.mp4)　　[4K 原片](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Trailer-4K.mp4)　　[下载试玩 0.2L1](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Black-Tide-0.2L1.html)**
+**[▶ 宣传片《剑过留墨》 · 1080p](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Trailer-1080p.mp4)　　[轻量版 · 720p](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Trailer.mp4)　　[下载试玩 0.2L1](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Black-Tide-0.2L1.html)**
 
 [![点击获取 86 秒完整宣传片](cover.gif)](https://github.com/himing234-collab/mojing-black-tide/releases/download/v0.2L1/Trailer-1080p.mp4)
 
@@ -23,3 +23,4 @@
 宣传片采用引擎演出。七把扩展名剑、九大门派和六臂修罗为演示内容，当前试玩版尚未开放。
 
 ![九大门派分镜](nine.jpg)
+
